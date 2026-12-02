@@ -287,7 +287,7 @@ function renderAll(groups, filename, warnings) {
     const pageCount = Math.ceil(g.items.length / 10);
     for (let p = 0; p < pageCount; p++) {
       const chunk = g.items.slice(p * 10, p * 10 + 10);
-      pagesEl.insertAdjacentHTML('beforeend', renderPageHtml(g, chunk, p + 1, pageCount, p * 10 + 1));
+      pagesEl.insertAdjacentHTML('beforeend', renderPageHtml(g, chunk, p + 1, pageCount, 1));
       totalPages++;
     }
     totalItems += g.items.length;
